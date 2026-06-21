@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>グリッドビューワー</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: sans-serif;
+      background: #f4f4f4;
+      padding: 1.5rem;
+    }
+    h1 {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 16px;
+    }
+    .cell {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .cell-header {
+      padding: 8px 12px;
+      background: #f8f8f8;
+      border-bottom: 1px solid #eee;
+      font-size: 13px;
+      color: #555;
+    }
+    iframe {
+      width: 100%;
+      height: 500px;
+      border: none;
+      display: block;
+    }
+    /* レスポンシブ: 2列 */
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    /* レスポンシブ: 1列 */
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ページ一覧</h1>
+
+  <div class="grid">
+    <div class="cell">
+      <div class="cell-header">page1.html</div>
+      <iframe src="UI_tab.html" title="page1"></iframe>
+    </div>
+    <div class="cell">
+      <div class="cell-header">page2.html</div>
+      <iframe src="accordion.html" title="page2"></iframe>
+    </div>
+    <div class="cell">
+      <div class="cell-header">page3.html</div>
+      <iframe src="quizgame.html" title="page3"></iframe>
+    </div>
+    <div class="cell">
+      <div class="cell-header">page4.html</div>
+      <iframe src="css_sample.html" title="page4"></iframe>
+    </div>
+    <div class="cell">
+      <div class="cell-header">page5.html</div>
+      <iframe src="block.html" title="page5"></iframe>
+    </div>
+    <div class="cell">
+      <div class="cell-header">page6.html</div>
+      <iframe src="三目並べ.html" title="page6"></iframe>
+    </div>
+  </div>
+
+</body>
+</html>

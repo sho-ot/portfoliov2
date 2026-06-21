@@ -1,0 +1,20 @@
+.acoodion {
+    width: 500px;
+    margin: 0 auto;
+}
+
+.acoodion-trigger {
+    margin: 0;
+    padding: 10px;
+    display: block;
+    background: #333;
+    color: #FFF;
+    border-top: 1px solid #fff;
+}
+
+.acoodion-contents{
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #CCC;
+    display: none;
+}
